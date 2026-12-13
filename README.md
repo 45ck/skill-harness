@@ -504,6 +504,10 @@ If another agent needs to install this repo or use it as the setup entrypoint, p
 - [scripts/external_skill_intake.py](scripts/external_skill_intake.py)
 - [scripts/build_release.py](scripts/build_release.py)
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=skill-harness), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 [MIT](LICENSE)
